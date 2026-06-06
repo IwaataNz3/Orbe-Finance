@@ -2,7 +2,7 @@ import axios from 'axios';
 
 // Usar o IP local se necessário, ou fallback para localhost
 const api = axios.create({
-  baseURL: 'http://localhost:8000',
+  baseURL: import.meta.env.VITE_API_URL || 'http://localhost:8000',
 });
 
 // Interceptor para adicionar o token JWT

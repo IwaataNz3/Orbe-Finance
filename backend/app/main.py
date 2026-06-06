@@ -8,10 +8,9 @@ Base.metadata.create_all(bind=engine)
 
 app = FastAPI(title="Orbe — Finance Dashboard API")
 
-# Configure CORS
+# Configure CORS to allow all origins temporarily for Vercel deploy
 origins = [
-    "http://localhost:5173",
-    "http://localhost:3000",
+    "*"
 ]
 
 app.add_middleware(
